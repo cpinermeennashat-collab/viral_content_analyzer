@@ -1,0 +1,2127 @@
+{
+  "channel_title": "Ledger & Legacy (SYNTHETIC DEMO CHANNEL)",
+  "channel_subscribers": 1850000,
+  "channel_total_views": 192000000,
+  "total_videos_indexed": 18,
+  "title_patterns": {
+    "count": 18,
+    "avg_word_count": 9.2,
+    "avg_char_count": 54.9,
+    "pct_with_number": 38.9,
+    "pct_with_money": 38.9,
+    "pct_with_question": 0.0,
+    "pct_with_colon": 33.3,
+    "pct_second_person": 5.6,
+    "avg_curiosity_score": 26.4,
+    "top_power_words": [
+      [
+        "billion",
+        5
+      ],
+      [
+        "empire",
+        3
+      ],
+      [
+        "rise",
+        2
+      ],
+      [
+        "fall",
+        2
+      ],
+      [
+        "story",
+        2
+      ],
+      [
+        "nobody",
+        1
+      ],
+      [
+        "destroyed",
+        1
+      ],
+      [
+        "scammer",
+        1
+      ],
+      [
+        "shocking",
+        1
+      ],
+      [
+        "truth",
+        1
+      ],
+      [
+        "million",
+        1
+      ],
+      [
+        "secret",
+        1
+      ],
+      [
+        "real",
+        1
+      ],
+      [
+        "behind",
+        1
+      ],
+      [
+        "scam",
+        1
+      ]
+    ],
+    "top_superlatives": [
+      [
+        "biggest",
+        2
+      ]
+    ],
+    "top_templates": [
+      [
+        "How {SUBJECT} Makes {NUM} Selling {SUBJECT} Nobody Wanted",
+        1
+      ],
+      [
+        "Kestrel {SUBJECT} How One Bad Decision Destroyed A {NUM} Company",
+        1
+      ],
+      [
+        "How {SUBJECT} Made {NUM} In A Housing Crash",
+        1
+      ],
+      [
+        "The Rise & Fall Of {SUBJECT} A {NUM} {SUBJECT} Empire",
+        1
+      ],
+      [
+        "Hurricane {SUBJECT} How An Ugly {SUBJECT} Made {NUM}",
+        1
+      ],
+      [
+        "How A {SUBJECT} Built {SUBJECT} From A {SUBJECT}",
+        1
+      ],
+      [
+        "How {SUBJECT} Insurance Made Billions {SUBJECT} Against You",
+        1
+      ],
+      [
+        "How {SUBJECT} Games Accidentally Created The Biggest {SUBJECT} In History",
+        1
+      ],
+      [
+        "The Scammer Who Sold {SUBJECT} Studios Twice",
+        1
+      ],
+      [
+        "The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy",
+        1
+      ]
+    ]
+  },
+  "thumbnail_patterns": {
+    "count": 18,
+    "avg_brightness": 125.1,
+    "avg_contrast": 17.9,
+    "avg_saturation": 130.1,
+    "avg_warm_ratio": 0.624,
+    "pct_with_detected_face": 0.0,
+    "avg_visual_hook_score": 41.6,
+    "face_detection_available": false
+  },
+  "category_breakdown": [
+    {
+      "label": "Empire / Bank / Billion",
+      "video_count": 7,
+      "total_views": 33280000,
+      "avg_views": 4754286.0
+    },
+    {
+      "label": "Twice / Studios / Sold",
+      "video_count": 11,
+      "total_views": 49450000,
+      "avg_views": 4495455.0
+    }
+  ],
+  "ideas_source": "rule_based",
+  "videos": [
+    {
+      "video_id": "demo001",
+      "title": "How Voltrex Makes $4 Billion Selling Batteries Nobody Wanted",
+      "url": "https://www.youtube.com/watch?v=demo001",
+      "view_count": 9800000,
+      "like_count": 410000,
+      "comment_count": 18500,
+      "duration_seconds": 920,
+      "published_at": "2023-01-10T15:00:00Z",
+      "category": "Twice / Studios / Sold",
+      "format_tags": [
+        "Origin / Rise & Fall Story"
+      ],
+      "title_analysis": {
+        "video_id": "demo001",
+        "title": "How Voltrex Makes $4 Billion Selling Batteries Nobody Wanted",
+        "char_count": 60,
+        "word_count": 9,
+        "has_number": true,
+        "has_money": true,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "billion",
+          "nobody"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "How {SUBJECT} Makes {NUM} Selling {SUBJECT} Nobody Wanted",
+        "curiosity_score": 45
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo001",
+        "width": 640,
+        "height": 360,
+        "brightness": 132.0,
+        "contrast": 21.4,
+        "saturation": 180.8,
+        "warm_ratio": 1.0,
+        "dominant_colors": [
+          "#f35d45",
+          "#da442c",
+          "#e14b33",
+          "#e8523a",
+          "#ef8263"
+        ],
+        "face_count": null,
+        "visual_hook_score": 57
+      },
+      "hook_analysis": {
+        "video_id": "demo001",
+        "available": true,
+        "hook_text": "In 2016 this company had $12 in the bank. Three years later it was worth $4 billion. But nobody expected what happened next. This is the story of Voltrex. It starts with a failed battery factory. And a founder nobody believed in.",
+        "has_number_in_hook": true,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": true,
+        "hook_word_count": 39,
+        "hook_score": 65,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo001",
+        "available": true,
+        "overall_wpm": 133.7,
+        "first_minute_wpm": 133.7,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.92,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo001",
+        "like_ratio": 0.04184,
+        "comment_ratio": 0.00189,
+        "views_per_day": 7585.1,
+        "views_vs_channel_avg": 2.13,
+        "proxy_retention_score": 100
+      },
+      "performance_score": {
+        "video_id": "demo001",
+        "overall_score": 73,
+        "breakdown": {
+          "engagement": 100,
+          "title": 45,
+          "thumbnail": 57,
+          "hook": 65
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'How Voltrex Makes $4 Billion Selling Batteries Nobody Wanted' scored 73/100. Likely drivers: it pulled 2.1x this channel's average views (7,585 views/day since upload); a strong like ratio (4.2% of viewers); a thumbnail built for feed visibility (a warm color palette); an opening hook using a stat/number dropped immediately, a contrast/twist setup; fits the channel's recurring 'Origin / Rise & Fall Story' format."
+      }
+    },
+    {
+      "video_id": "demo007",
+      "title": "Kestrel Airlines: How One Bad Decision Destroyed A $9 Billion Company",
+      "url": "https://www.youtube.com/watch?v=demo007",
+      "view_count": 8900000,
+      "like_count": 380000,
+      "comment_count": 21000,
+      "duration_seconds": 1100,
+      "published_at": "2022-02-11T15:00:00Z",
+      "category": "Empire / Bank / Billion",
+      "format_tags": [
+        "Rivalry / Comparison"
+      ],
+      "title_analysis": {
+        "video_id": "demo007",
+        "title": "Kestrel Airlines: How One Bad Decision Destroyed A $9 Billion Company",
+        "char_count": 69,
+        "word_count": 11,
+        "has_number": true,
+        "has_money": true,
+        "has_question": false,
+        "has_colon": true,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "destroyed",
+          "billion"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "Kestrel {SUBJECT} How One Bad Decision Destroyed A {NUM} Company",
+        "curiosity_score": 50
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo007",
+        "width": 640,
+        "height": 360,
+        "brightness": 89.1,
+        "contrast": 35.1,
+        "saturation": 158.9,
+        "warm_ratio": 0.112,
+        "dominant_colors": [
+          "#3b5995",
+          "#22407c",
+          "#294783",
+          "#304e8a",
+          "#848091"
+        ],
+        "face_count": null,
+        "visual_hook_score": 43
+      },
+      "hook_analysis": {
+        "video_id": "demo007",
+        "available": true,
+        "hook_text": "One email. That's all it took. $9 billion dollars, gone. Why did the board approve it anyway? You won't believe who signed off on it.",
+        "has_number_in_hook": true,
+        "has_question_in_hook": true,
+        "has_second_person_in_hook": true,
+        "has_contrast_marker": false,
+        "hook_word_count": 24,
+        "hook_score": 80,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo007",
+        "available": true,
+        "overall_wpm": 137.1,
+        "first_minute_wpm": 137.1,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.62,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo007",
+        "like_ratio": 0.0427,
+        "comment_ratio": 0.00236,
+        "views_per_day": 5476.9,
+        "views_vs_channel_avg": 1.94,
+        "proxy_retention_score": 98
+      },
+      "performance_score": {
+        "video_id": "demo007",
+        "overall_score": 74,
+        "breakdown": {
+          "engagement": 98,
+          "title": 50,
+          "thumbnail": 43,
+          "hook": 80
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'Kestrel Airlines: How One Bad Decision Destroyed A $9 Billion Company' scored 74/100. Likely drivers: it pulled 1.9x this channel's average views (5,477 views/day since upload); a strong like ratio (4.3% of viewers); an opening hook using a stat/number dropped immediately, an open question; fits the channel's recurring 'Rivalry / Comparison' format."
+      }
+    },
+    {
+      "video_id": "demo018",
+      "title": "How Copperhall Realty Made $1 Billion In A Housing Crash",
+      "url": "https://www.youtube.com/watch?v=demo018",
+      "view_count": 7600000,
+      "like_count": 320000,
+      "comment_count": 16800,
+      "duration_seconds": 810,
+      "published_at": "2023-11-02T15:00:00Z",
+      "category": "Twice / Studios / Sold",
+      "format_tags": [],
+      "title_analysis": {
+        "video_id": "demo018",
+        "title": "How Copperhall Realty Made $1 Billion In A Housing Crash",
+        "char_count": 56,
+        "word_count": 10,
+        "has_number": true,
+        "has_money": true,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "billion"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "How {SUBJECT} Made {NUM} In A Housing Crash",
+        "curiosity_score": 35
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo018",
+        "width": 640,
+        "height": 360,
+        "brightness": 135.5,
+        "contrast": 20.3,
+        "saturation": 182.6,
+        "warm_ratio": 1.0,
+        "dominant_colors": [
+          "#d1773b",
+          "#b85e22",
+          "#bf6529",
+          "#c66c30",
+          "#db915d"
+        ],
+        "face_count": null,
+        "visual_hook_score": 57
+      },
+      "hook_analysis": {
+        "video_id": "demo018",
+        "available": true,
+        "hook_text": "Everyone else was losing their homes. This company made $1 billion dollars. Here's how they saw it coming.",
+        "has_number_in_hook": true,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": false,
+        "hook_word_count": 17,
+        "hook_score": 45,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo018",
+        "available": true,
+        "overall_wpm": 136.0,
+        "first_minute_wpm": 136.0,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.5,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo018",
+        "like_ratio": 0.04211,
+        "comment_ratio": 0.00221,
+        "views_per_day": 7630.5,
+        "views_vs_channel_avg": 1.65,
+        "proxy_retention_score": 81
+      },
+      "performance_score": {
+        "video_id": "demo018",
+        "overall_score": 60,
+        "breakdown": {
+          "engagement": 81,
+          "title": 35,
+          "thumbnail": 57,
+          "hook": 45
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'How Copperhall Realty Made $1 Billion In A Housing Crash' scored 60/100. Likely drivers: it pulled 1.6x this channel's average views (7,630 views/day since upload); a strong like ratio (4.2% of viewers); a thumbnail built for feed visibility (a warm color palette)."
+      }
+    },
+    {
+      "video_id": "demo002",
+      "title": "The Rise & Fall Of Ferrocan: A $6 Billion Steel Empire",
+      "url": "https://www.youtube.com/watch?v=demo002",
+      "view_count": 7200000,
+      "like_count": 265000,
+      "comment_count": 12100,
+      "duration_seconds": 1040,
+      "published_at": "2022-06-02T15:00:00Z",
+      "category": "Empire / Bank / Billion",
+      "format_tags": [
+        "Origin / Rise & Fall Story"
+      ],
+      "title_analysis": {
+        "video_id": "demo002",
+        "title": "The Rise & Fall Of Ferrocan: A $6 Billion Steel Empire",
+        "char_count": 54,
+        "word_count": 11,
+        "has_number": true,
+        "has_money": true,
+        "has_question": false,
+        "has_colon": true,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "rise",
+          "fall",
+          "billion",
+          "empire"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "The Rise & Fall Of {SUBJECT} A {NUM} {SUBJECT} Empire",
+        "curiosity_score": 60
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo002",
+        "width": 640,
+        "height": 360,
+        "brightness": 110.6,
+        "contrast": 11.5,
+        "saturation": 21.0,
+        "warm_ratio": 0.0,
+        "dominant_colors": [
+          "#686872",
+          "#5e5e68",
+          "#72727c",
+          "#797983",
+          "#7e7e88"
+        ],
+        "face_count": null,
+        "visual_hook_score": 12
+      },
+      "hook_analysis": {
+        "video_id": "demo002",
+        "available": true,
+        "hook_text": "Ferrocan built half the bridges in Europe. Then it lost everything in eighteen months. Why did nobody stop it? This is the rise and fall of a steel empire.",
+        "has_number_in_hook": false,
+        "has_question_in_hook": true,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": true,
+        "hook_word_count": 29,
+        "hook_score": 60,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo002",
+        "available": true,
+        "overall_wpm": 151.3,
+        "first_minute_wpm": 151.3,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.88,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo002",
+        "like_ratio": 0.03681,
+        "comment_ratio": 0.00168,
+        "views_per_day": 4755.6,
+        "views_vs_channel_avg": 1.57,
+        "proxy_retention_score": 89
+      },
+      "performance_score": {
+        "video_id": "demo002",
+        "overall_score": 62,
+        "breakdown": {
+          "engagement": 89,
+          "title": 60,
+          "thumbnail": 12,
+          "hook": 60
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'The Rise & Fall Of Ferrocan: A $6 Billion Steel Empire' scored 62/100. Likely drivers: it pulled 1.6x this channel's average views (4,756 views/day since upload); a strong like ratio (3.7% of viewers); a high-curiosity title (a concrete number/dollar figure; curiosity-gap words (rise, fall, billion); a two-part colon structure); an opening hook using a contrast/twist setup, an open question; fits the channel's recurring 'Origin / Rise & Fall Story' format."
+      }
+    },
+    {
+      "video_id": "demo011",
+      "title": "Hurricane Boots: How An Ugly Shoe Made $3 Billion",
+      "url": "https://www.youtube.com/watch?v=demo011",
+      "view_count": 6800000,
+      "like_count": 300000,
+      "comment_count": 14000,
+      "duration_seconds": 700,
+      "published_at": "2022-09-25T15:00:00Z",
+      "category": "Empire / Bank / Billion",
+      "format_tags": [],
+      "title_analysis": {
+        "video_id": "demo011",
+        "title": "Hurricane Boots: How An Ugly Shoe Made $3 Billion",
+        "char_count": 49,
+        "word_count": 9,
+        "has_number": true,
+        "has_money": true,
+        "has_question": false,
+        "has_colon": true,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "billion"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "Hurricane {SUBJECT} How An Ugly {SUBJECT} Made {NUM}",
+        "curiosity_score": 40
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo011",
+        "width": 640,
+        "height": 360,
+        "brightness": 174.1,
+        "contrast": 10.9,
+        "saturation": 193.1,
+        "warm_ratio": 1.0,
+        "dominant_colors": [
+          "#ea9022",
+          "#ffa83a",
+          "#f59b2d",
+          "#ffaf41",
+          "#e5ab75"
+        ],
+        "face_count": null,
+        "visual_hook_score": 54
+      },
+      "hook_analysis": {
+        "video_id": "demo011",
+        "available": true,
+        "hook_text": "Everyone hated the way it looked. Then it made $3 billion dollars. Here's the part nobody talks about.",
+        "has_number_in_hook": true,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": true,
+        "hook_word_count": 17,
+        "hook_score": 65,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo011",
+        "available": true,
+        "overall_wpm": 136.0,
+        "first_minute_wpm": 136.0,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.5,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo011",
+        "like_ratio": 0.04412,
+        "comment_ratio": 0.00206,
+        "views_per_day": 4860.6,
+        "views_vs_channel_avg": 1.48,
+        "proxy_retention_score": 76
+      },
+      "performance_score": {
+        "video_id": "demo011",
+        "overall_score": 62,
+        "breakdown": {
+          "engagement": 76,
+          "title": 40,
+          "thumbnail": 54,
+          "hook": 65
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'Hurricane Boots: How An Ugly Shoe Made $3 Billion' scored 62/100. Likely drivers: a strong like ratio (4.4% of viewers); an opening hook using a stat/number dropped immediately, a contrast/twist setup."
+      }
+    },
+    {
+      "video_id": "demo003",
+      "title": "How A College Dropout Built Bramble Coffee From A Garage",
+      "url": "https://www.youtube.com/watch?v=demo003",
+      "view_count": 6100000,
+      "like_count": 240000,
+      "comment_count": 9000,
+      "duration_seconds": 780,
+      "published_at": "2021-11-20T15:00:00Z",
+      "category": "Twice / Studios / Sold",
+      "format_tags": [],
+      "title_analysis": {
+        "video_id": "demo003",
+        "title": "How A College Dropout Built Bramble Coffee From A Garage",
+        "char_count": 56,
+        "word_count": 10,
+        "has_number": false,
+        "has_money": false,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 0,
+        "power_words": [],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "How A {SUBJECT} Built {SUBJECT} From A {SUBJECT}",
+        "curiosity_score": 0
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo003",
+        "width": 640,
+        "height": 360,
+        "brightness": 134.8,
+        "contrast": 20.5,
+        "saturation": 145.9,
+        "warm_ratio": 1.0,
+        "dominant_colors": [
+          "#b3814f",
+          "#9a6836",
+          "#a16f3d",
+          "#a87644",
+          "#ca9769"
+        ],
+        "face_count": null,
+        "visual_hook_score": 53
+      },
+      "hook_analysis": {
+        "video_id": "demo003",
+        "available": true,
+        "hook_text": "You've probably had Bramble Coffee. But you have no idea how it started. $40. A garage. One bad idea.",
+        "has_number_in_hook": true,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": true,
+        "has_contrast_marker": true,
+        "hook_word_count": 18,
+        "hook_score": 80,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo003",
+        "available": true,
+        "overall_wpm": 144.0,
+        "first_minute_wpm": 144.0,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.5,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo003",
+        "like_ratio": 0.03934,
+        "comment_ratio": 0.00148,
+        "views_per_day": 3571.4,
+        "views_vs_channel_avg": 1.33,
+        "proxy_retention_score": 73
+      },
+      "performance_score": {
+        "video_id": "demo003",
+        "overall_score": 56,
+        "breakdown": {
+          "engagement": 73,
+          "title": 0,
+          "thumbnail": 53,
+          "hook": 80
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'How A College Dropout Built Bramble Coffee From A Garage' scored 56/100. Likely drivers: a strong like ratio (3.9% of viewers); an opening hook using a stat/number dropped immediately, a contrast/twist setup."
+      }
+    },
+    {
+      "video_id": "demo013",
+      "title": "How Tidewell Insurance Made Billions Betting Against You",
+      "url": "https://www.youtube.com/watch?v=demo013",
+      "view_count": 5900000,
+      "like_count": 210000,
+      "comment_count": 9700,
+      "duration_seconds": 880,
+      "published_at": "2023-05-19T15:00:00Z",
+      "category": "Twice / Studios / Sold",
+      "format_tags": [],
+      "title_analysis": {
+        "video_id": "demo013",
+        "title": "How Tidewell Insurance Made Billions Betting Against You",
+        "char_count": 56,
+        "word_count": 8,
+        "has_number": false,
+        "has_money": false,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 0,
+        "power_words": [],
+        "superlatives": [],
+        "is_second_person": true,
+        "template": "How {SUBJECT} Insurance Made Billions {SUBJECT} Against You",
+        "curiosity_score": 10
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo013",
+        "width": 640,
+        "height": 360,
+        "brightness": 102.4,
+        "contrast": 30.7,
+        "saturation": 116.3,
+        "warm_ratio": 0.112,
+        "dominant_colors": [
+          "#2c5e4a",
+          "#376955",
+          "#457763",
+          "#4c7e6a",
+          "#c5a37d"
+        ],
+        "face_count": null,
+        "visual_hook_score": 36
+      },
+      "hook_analysis": {
+        "video_id": "demo013",
+        "available": true,
+        "hook_text": "You've paid this company your whole life. And you didn't know the formula was rigged. Until now.",
+        "has_number_in_hook": false,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": true,
+        "has_contrast_marker": true,
+        "hook_word_count": 17,
+        "hook_score": 55,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo013",
+        "available": true,
+        "overall_wpm": 145.7,
+        "first_minute_wpm": 145.7,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.33,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo013",
+        "like_ratio": 0.03559,
+        "comment_ratio": 0.00164,
+        "views_per_day": 5073.1,
+        "views_vs_channel_avg": 1.28,
+        "proxy_retention_score": 82
+      },
+      "performance_score": {
+        "video_id": "demo013",
+        "overall_score": 53,
+        "breakdown": {
+          "engagement": 82,
+          "title": 10,
+          "thumbnail": 36,
+          "hook": 55
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'How Tidewell Insurance Made Billions Betting Against You' scored 53/100. Likely drivers: a strong like ratio (3.6% of viewers); an opening hook using a contrast/twist setup."
+      }
+    },
+    {
+      "video_id": "demo005",
+      "title": "How Quillion Games Accidentally Created The Biggest Flop In History",
+      "url": "https://www.youtube.com/watch?v=demo005",
+      "view_count": 5300000,
+      "like_count": 190000,
+      "comment_count": 15200,
+      "duration_seconds": 700,
+      "published_at": "2023-08-05T15:00:00Z",
+      "category": "Twice / Studios / Sold",
+      "format_tags": [
+        "Rivalry / Comparison"
+      ],
+      "title_analysis": {
+        "video_id": "demo005",
+        "title": "How Quillion Games Accidentally Created The Biggest Flop In History",
+        "char_count": 67,
+        "word_count": 10,
+        "has_number": false,
+        "has_money": false,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 0,
+        "power_words": [],
+        "superlatives": [
+          "biggest"
+        ],
+        "is_second_person": false,
+        "template": "How {SUBJECT} Games Accidentally Created The Biggest {SUBJECT} In History",
+        "curiosity_score": 10
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo005",
+        "width": 640,
+        "height": 360,
+        "brightness": 109.5,
+        "contrast": 28.4,
+        "saturation": 187.5,
+        "warm_ratio": 1.0,
+        "dominant_colors": [
+          "#cc2222",
+          "#d72d2d",
+          "#e53b3b",
+          "#ec4242",
+          "#e29976"
+        ],
+        "face_count": null,
+        "visual_hook_score": 62
+      },
+      "hook_analysis": {
+        "video_id": "demo005",
+        "available": true,
+        "hook_text": "$200 million. Gone in six weeks. Turns out nobody wanted to play it. But the real story is worse than you think.",
+        "has_number_in_hook": true,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": true,
+        "has_contrast_marker": true,
+        "hook_word_count": 21,
+        "hook_score": 80,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo005",
+        "available": true,
+        "overall_wpm": 148.2,
+        "first_minute_wpm": 148.2,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.83,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo005",
+        "like_ratio": 0.03585,
+        "comment_ratio": 0.00287,
+        "views_per_day": 4884.8,
+        "views_vs_channel_avg": 1.15,
+        "proxy_retention_score": 68
+      },
+      "performance_score": {
+        "video_id": "demo005",
+        "overall_score": 58,
+        "breakdown": {
+          "engagement": 68,
+          "title": 10,
+          "thumbnail": 62,
+          "hook": 80
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'How Quillion Games Accidentally Created The Biggest Flop In History' scored 58/100. Likely drivers: a strong like ratio (3.6% of viewers); a thumbnail built for feed visibility (a warm color palette); an opening hook using a stat/number dropped immediately, a contrast/twist setup; fits the channel's recurring 'Rivalry / Comparison' format."
+      }
+    },
+    {
+      "video_id": "demo009",
+      "title": "The Scammer Who Sold Glasswick Studios Twice",
+      "url": "https://www.youtube.com/watch?v=demo009",
+      "view_count": 4700000,
+      "like_count": 150000,
+      "comment_count": 8300,
+      "duration_seconds": 610,
+      "published_at": "2020-12-01T15:00:00Z",
+      "category": "Twice / Studios / Sold",
+      "format_tags": [],
+      "title_analysis": {
+        "video_id": "demo009",
+        "title": "The Scammer Who Sold Glasswick Studios Twice",
+        "char_count": 44,
+        "word_count": 7,
+        "has_number": false,
+        "has_money": false,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "scammer"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "The Scammer Who Sold {SUBJECT} Studios Twice",
+        "curiosity_score": 10
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo009",
+        "width": 640,
+        "height": 360,
+        "brightness": 116.5,
+        "contrast": 26.1,
+        "saturation": 171.1,
+        "warm_ratio": 1.0,
+        "dominant_colors": [
+          "#d14581",
+          "#b82c68",
+          "#bf336f",
+          "#c63a76",
+          "#db7485"
+        ],
+        "face_count": null,
+        "visual_hook_score": 59
+      },
+      "hook_analysis": {
+        "video_id": "demo009",
+        "available": true,
+        "hook_text": "He sold the same studio to two buyers. In the same week. How did nobody notice?",
+        "has_number_in_hook": false,
+        "has_question_in_hook": true,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": false,
+        "hook_word_count": 16,
+        "hook_score": 40,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo009",
+        "available": true,
+        "overall_wpm": 147.7,
+        "first_minute_wpm": 147.7,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.17,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo009",
+        "like_ratio": 0.03191,
+        "comment_ratio": 0.00177,
+        "views_per_day": 2279.3,
+        "views_vs_channel_avg": 1.02,
+        "proxy_retention_score": 65
+      },
+      "performance_score": {
+        "video_id": "demo009",
+        "overall_score": 48,
+        "breakdown": {
+          "engagement": 65,
+          "title": 10,
+          "thumbnail": 59,
+          "hook": 40
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'The Scammer Who Sold Glasswick Studios Twice' scored 48/100. Likely drivers: a strong like ratio (3.2% of viewers); a thumbnail built for feed visibility (a warm color palette)."
+      }
+    },
+    {
+      "video_id": "demo017",
+      "title": "The SHOCKING Truth About Estuary Films' Bankruptcy",
+      "url": "https://www.youtube.com/watch?v=demo017",
+      "view_count": 4300000,
+      "like_count": 140000,
+      "comment_count": 7200,
+      "duration_seconds": 730,
+      "published_at": "2022-12-14T15:00:00Z",
+      "category": "Empire / Bank / Billion",
+      "format_tags": [
+        "Origin / Rise & Fall Story"
+      ],
+      "title_analysis": {
+        "video_id": "demo017",
+        "title": "The SHOCKING Truth About Estuary Films' Bankruptcy",
+        "char_count": 50,
+        "word_count": 7,
+        "has_number": false,
+        "has_money": false,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 1,
+        "power_words": [
+          "shocking",
+          "truth"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy",
+        "curiosity_score": 25
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo017",
+        "width": 640,
+        "height": 360,
+        "brightness": 188.8,
+        "contrast": 11.7,
+        "saturation": 177.2,
+        "warm_ratio": 1.0,
+        "dominant_colors": [
+          "#d2bd32",
+          "#deca3f",
+          "#e7d347",
+          "#ecd84c",
+          "#d4b252"
+        ],
+        "face_count": null,
+        "visual_hook_score": 52
+      },
+      "hook_analysis": {
+        "video_id": "demo017",
+        "available": true,
+        "hook_text": "This studio made your favorite movies. Then it disappeared overnight. Why did nobody warn the actors?",
+        "has_number_in_hook": false,
+        "has_question_in_hook": true,
+        "has_second_person_in_hook": true,
+        "has_contrast_marker": true,
+        "hook_word_count": 16,
+        "hook_score": 75,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo017",
+        "available": true,
+        "overall_wpm": 128.0,
+        "first_minute_wpm": 128.0,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.5,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo017",
+        "like_ratio": 0.03256,
+        "comment_ratio": 0.00167,
+        "views_per_day": 3260.0,
+        "views_vs_channel_avg": 0.94,
+        "proxy_retention_score": 63
+      },
+      "performance_score": {
+        "video_id": "demo017",
+        "overall_score": 56,
+        "breakdown": {
+          "engagement": 63,
+          "title": 25,
+          "thumbnail": 52,
+          "hook": 75
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'The SHOCKING Truth About Estuary Films' Bankruptcy' scored 56/100. Likely drivers: a strong like ratio (3.3% of viewers); an opening hook using a contrast/twist setup, an open question; fits the channel's recurring 'Origin / Rise & Fall Story' format."
+      }
+    },
+    {
+      "video_id": "demo015",
+      "title": "How Fennimore Toys Built An Empire From A Single Idea",
+      "url": "https://www.youtube.com/watch?v=demo015",
+      "view_count": 3600000,
+      "like_count": 95000,
+      "comment_count": 4600,
+      "duration_seconds": 690,
+      "published_at": "2020-03-08T15:00:00Z",
+      "category": "Empire / Bank / Billion",
+      "format_tags": [
+        "Origin / Rise & Fall Story"
+      ],
+      "title_analysis": {
+        "video_id": "demo015",
+        "title": "How Fennimore Toys Built An Empire From A Single Idea",
+        "char_count": 53,
+        "word_count": 10,
+        "has_number": false,
+        "has_money": false,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "empire"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "How {SUBJECT} Built An Empire From A Single Idea",
+        "curiosity_score": 10
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo015",
+        "width": 640,
+        "height": 360,
+        "brightness": 138.4,
+        "contrast": 18.9,
+        "saturation": 165.5,
+        "warm_ratio": 1.0,
+        "dominant_colors": [
+          "#ff5977",
+          "#ea405e",
+          "#f14765",
+          "#f84e6c",
+          "#f28080"
+        ],
+        "face_count": null,
+        "visual_hook_score": 54
+      },
+      "hook_analysis": {
+        "video_id": "demo015",
+        "available": true,
+        "hook_text": "Every investor said no. 37 times. Then one idea changed everything.",
+        "has_number_in_hook": true,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": true,
+        "hook_word_count": 10,
+        "hook_score": 45,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo015",
+        "available": true,
+        "overall_wpm": 100.0,
+        "first_minute_wpm": 100.0,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.0,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo015",
+        "like_ratio": 0.02639,
+        "comment_ratio": 0.00128,
+        "views_per_day": 1545.1,
+        "views_vs_channel_avg": 0.78,
+        "proxy_retention_score": 59
+      },
+      "performance_score": {
+        "video_id": "demo015",
+        "overall_score": 45,
+        "breakdown": {
+          "engagement": 59,
+          "title": 10,
+          "thumbnail": 54,
+          "hook": 45
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'How Fennimore Toys Built An Empire From A Single Idea' scored 45/100. Likely drivers: a strong like ratio (2.6% of viewers); fits the channel's recurring 'Origin / Rise & Fall Story' format."
+      }
+    },
+    {
+      "video_id": "demo008",
+      "title": "How Marrow Foods Turned Expired Milk Into A $500 Million Business",
+      "url": "https://www.youtube.com/watch?v=demo008",
+      "view_count": 3200000,
+      "like_count": 88000,
+      "comment_count": 4100,
+      "duration_seconds": 640,
+      "published_at": "2021-03-18T15:00:00Z",
+      "category": "Twice / Studios / Sold",
+      "format_tags": [],
+      "title_analysis": {
+        "video_id": "demo008",
+        "title": "How Marrow Foods Turned Expired Milk Into A $500 Million Business",
+        "char_count": 65,
+        "word_count": 11,
+        "has_number": true,
+        "has_money": true,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "million"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "How {SUBJECT} Foods Turned {SUBJECT} Into A {NUM} Business",
+        "curiosity_score": 35
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo008",
+        "width": 640,
+        "height": 360,
+        "brightness": 219.7,
+        "contrast": 16.8,
+        "saturation": 110.2,
+        "warm_ratio": 1.0,
+        "dominant_colors": [
+          "#f0db82",
+          "#fce88e",
+          "#fff197",
+          "#fff69c",
+          "#e5c27e"
+        ],
+        "face_count": null,
+        "visual_hook_score": 46
+      },
+      "hook_analysis": {
+        "video_id": "demo008",
+        "available": true,
+        "hook_text": "This company sold spoiled milk on purpose. Then made half a billion dollars.",
+        "has_number_in_hook": false,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": true,
+        "hook_word_count": 13,
+        "hook_score": 20,
+        "reason_unavailable": null
+      },
+      "pacing_analysis": {
+        "video_id": "demo008",
+        "available": true,
+        "overall_wpm": 141.8,
+        "first_minute_wpm": 141.8,
+        "pacing_acceleration": 1.0,
+        "avg_segment_seconds": 2.75,
+        "reason_unavailable": null
+      },
+      "engagement_proxy": {
+        "video_id": "demo008",
+        "like_ratio": 0.0275,
+        "comment_ratio": 0.00128,
+        "views_per_day": 1636.8,
+        "views_vs_channel_avg": 0.7,
+        "proxy_retention_score": 57
+      },
+      "performance_score": {
+        "video_id": "demo008",
+        "overall_score": 43,
+        "breakdown": {
+          "engagement": 57,
+          "title": 35,
+          "thumbnail": 46,
+          "hook": 20
+        },
+        "weights_used": {
+          "engagement": 0.4,
+          "title": 0.2,
+          "thumbnail": 0.2,
+          "hook": 0.2
+        },
+        "explanation": "'How Marrow Foods Turned Expired Milk Into A $500 Million Business' scored 43/100. Likely drivers: a strong like ratio (2.8% of viewers)."
+      }
+    },
+    {
+      "video_id": "demo004",
+      "title": "Nordholm: The Secret Watch Company That Fooled The Rich",
+      "url": "https://www.youtube.com/watch?v=demo004",
+      "view_count": 2400000,
+      "like_count": 61000,
+      "comment_count": 2200,
+      "duration_seconds": 860,
+      "published_at": "2020-09-14T15:00:00Z",
+      "category": "Twice / Studios / Sold",
+      "format_tags": [],
+      "title_analysis": {
+        "video_id": "demo004",
+        "title": "Nordholm: The Secret Watch Company That Fooled The Rich",
+        "char_count": 55,
+        "word_count": 9,
+        "has_number": false,
+        "has_money": false,
+        "has_question": false,
+        "has_colon": true,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "secret"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "Nordholm: The Secret {SUBJECT} Company That {SUBJECT} The {SUBJECT}",
+        "curiosity_score": 15
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo004",
+        "width": 640,
+        "height": 360,
+        "brightness": 60.6,
+        "contrast": 11.5,
+        "saturation": 37.3,
+        "warm_ratio": 0.0,
+        "dominant_colors": [
+          "#363640",
+          "#2c2c36",
+          "#40404a",
+          "#474751",
+          "#4c4c56"
+        ],
+        "face_count": null,
+        "visual_hook_score": 14
+      },
+      "hook_analysis": {
+        "video_id": "demo004",
+        "available": false,
+        "hook_text": "",
+        "has_number_in_hook": false,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": false,
+        "hook_word_count": 0,
+        "hook_score": 0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "pacing_analysis": {
+        "video_id": "demo004",
+        "available": false,
+        "overall_wpm": 0.0,
+        "first_minute_wpm": 0.0,
+        "pacing_acceleration": 0.0,
+        "avg_segment_seconds": 0.0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "engagement_proxy": {
+        "video_id": "demo004",
+        "like_ratio": 0.02542,
+        "comment_ratio": 0.00092,
+        "views_per_day": 1121.5,
+        "views_vs_channel_avg": 0.52,
+        "proxy_retention_score": 63
+      },
+      "performance_score": {
+        "video_id": "demo004",
+        "overall_score": 39,
+        "breakdown": {
+          "engagement": 63,
+          "title": 15,
+          "thumbnail": 14
+        },
+        "weights_used": {
+          "engagement": 0.5,
+          "title": 0.25,
+          "thumbnail": 0.25
+        },
+        "explanation": "'Nordholm: The Secret Watch Company That Fooled The Rich' scored 39/100. Likely drivers: it underperformed the channel average (0.5x), which likely caps how much the title/thumbnail/hook could compensate; a strong like ratio (2.5% of viewers); no caption track was available to verify the opening hook, so this factor was excluded from scoring rather than assumed."
+      }
+    },
+    {
+      "video_id": "demo014",
+      "title": "Choral Records: The Real Story Behind Music's Biggest Scam",
+      "url": "https://www.youtube.com/watch?v=demo014",
+      "view_count": 2100000,
+      "like_count": 54000,
+      "comment_count": 3100,
+      "duration_seconds": 760,
+      "published_at": "2021-01-22T15:00:00Z",
+      "category": "Twice / Studios / Sold",
+      "format_tags": [],
+      "title_analysis": {
+        "video_id": "demo014",
+        "title": "Choral Records: The Real Story Behind Music's Biggest Scam",
+        "char_count": 58,
+        "word_count": 9,
+        "has_number": false,
+        "has_money": false,
+        "has_question": false,
+        "has_colon": true,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "real",
+          "story",
+          "behind",
+          "scam"
+        ],
+        "superlatives": [
+          "biggest"
+        ],
+        "is_second_person": false,
+        "template": "Choral Records: The Real Story Behind {SUBJECT} Biggest Scam",
+        "curiosity_score": 45
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo014",
+        "width": 640,
+        "height": 360,
+        "brightness": 94.8,
+        "contrast": 11.5,
+        "saturation": 160.2,
+        "warm_ratio": 0.0,
+        "dominant_colors": [
+          "#86369a",
+          "#7c2c90",
+          "#9040a4",
+          "#9747ab",
+          "#9c4cb0"
+        ],
+        "face_count": null,
+        "visual_hook_score": 30
+      },
+      "hook_analysis": {
+        "video_id": "demo014",
+        "available": false,
+        "hook_text": "",
+        "has_number_in_hook": false,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": false,
+        "hook_word_count": 0,
+        "hook_score": 0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "pacing_analysis": {
+        "video_id": "demo014",
+        "available": false,
+        "overall_wpm": 0.0,
+        "first_minute_wpm": 0.0,
+        "pacing_acceleration": 0.0,
+        "avg_segment_seconds": 0.0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "engagement_proxy": {
+        "video_id": "demo014",
+        "like_ratio": 0.02571,
+        "comment_ratio": 0.00148,
+        "views_per_day": 1044.8,
+        "views_vs_channel_avg": 0.46,
+        "proxy_retention_score": 51
+      },
+      "performance_score": {
+        "video_id": "demo014",
+        "overall_score": 44,
+        "breakdown": {
+          "engagement": 51,
+          "title": 45,
+          "thumbnail": 30
+        },
+        "weights_used": {
+          "engagement": 0.5,
+          "title": 0.25,
+          "thumbnail": 0.25
+        },
+        "explanation": "'Choral Records: The Real Story Behind Music's Biggest Scam' scored 44/100. Likely drivers: it underperformed the channel average (0.5x), which likely caps how much the title/thumbnail/hook could compensate; a strong like ratio (2.6% of viewers); no caption track was available to verify the opening hook, so this factor was excluded from scoring rather than assumed."
+      }
+    },
+    {
+      "video_id": "demo012",
+      "title": "The Rise & Fall Of Ravensworth Bank",
+      "url": "https://www.youtube.com/watch?v=demo012",
+      "view_count": 1500000,
+      "like_count": 33000,
+      "comment_count": 1400,
+      "duration_seconds": 1200,
+      "published_at": "2018-07-30T15:00:00Z",
+      "category": "Empire / Bank / Billion",
+      "format_tags": [
+        "Origin / Rise & Fall Story"
+      ],
+      "title_analysis": {
+        "video_id": "demo012",
+        "title": "The Rise & Fall Of Ravensworth Bank",
+        "char_count": 35,
+        "word_count": 7,
+        "has_number": false,
+        "has_money": false,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "rise",
+          "fall"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "The Rise & Fall Of {SUBJECT} Bank",
+        "curiosity_score": 20
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo012",
+        "width": 640,
+        "height": 360,
+        "brightness": 79.5,
+        "contrast": 11.5,
+        "saturation": 0.0,
+        "warm_ratio": 0.0,
+        "dominant_colors": [
+          "#4a4a4a",
+          "#404040",
+          "#545454",
+          "#5b5b5b",
+          "#606060"
+        ],
+        "face_count": null,
+        "visual_hook_score": 10
+      },
+      "hook_analysis": {
+        "video_id": "demo012",
+        "available": false,
+        "hook_text": "",
+        "has_number_in_hook": false,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": false,
+        "hook_word_count": 0,
+        "hook_score": 0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "pacing_analysis": {
+        "video_id": "demo012",
+        "available": false,
+        "overall_wpm": 0.0,
+        "first_minute_wpm": 0.0,
+        "pacing_acceleration": 0.0,
+        "avg_segment_seconds": 0.0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "engagement_proxy": {
+        "video_id": "demo012",
+        "like_ratio": 0.022,
+        "comment_ratio": 0.00093,
+        "views_per_day": 514.2,
+        "views_vs_channel_avg": 0.33,
+        "proxy_retention_score": 58
+      },
+      "performance_score": {
+        "video_id": "demo012",
+        "overall_score": 36,
+        "breakdown": {
+          "engagement": 58,
+          "title": 20,
+          "thumbnail": 10
+        },
+        "weights_used": {
+          "engagement": 0.5,
+          "title": 0.25,
+          "thumbnail": 0.25
+        },
+        "explanation": "'The Rise & Fall Of Ravensworth Bank' scored 36/100. Likely drivers: it underperformed the channel average (0.3x), which likely caps how much the title/thumbnail/hook could compensate; a strong like ratio (2.2% of viewers); no caption track was available to verify the opening hook, so this factor was excluded from scoring rather than assumed; fits the channel's recurring 'Origin / Rise & Fall Story' format."
+      }
+    },
+    {
+      "video_id": "demo016",
+      "title": "Blackpine Lumber: How A Family Business Became A Monopoly",
+      "url": "https://www.youtube.com/watch?v=demo016",
+      "view_count": 1250000,
+      "like_count": 25000,
+      "comment_count": 1000,
+      "duration_seconds": 900,
+      "published_at": "2019-06-17T15:00:00Z",
+      "category": "Twice / Studios / Sold",
+      "format_tags": [],
+      "title_analysis": {
+        "video_id": "demo016",
+        "title": "Blackpine Lumber: How A Family Business Became A Monopoly",
+        "char_count": 57,
+        "word_count": 9,
+        "has_number": false,
+        "has_money": false,
+        "has_question": false,
+        "has_colon": true,
+        "all_caps_word_count": 0,
+        "power_words": [],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "Blackpine {SUBJECT} How A Family Business Became A {SUBJECT}",
+        "curiosity_score": 5
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo016",
+        "width": 640,
+        "height": 360,
+        "brightness": 83.2,
+        "contrast": 11.5,
+        "saturation": 103.5,
+        "warm_ratio": 1.0,
+        "dominant_colors": [
+          "#5e4a36",
+          "#54402c",
+          "#685440",
+          "#6f5b47",
+          "#74604c"
+        ],
+        "face_count": null,
+        "visual_hook_score": 42
+      },
+      "hook_analysis": {
+        "video_id": "demo016",
+        "available": false,
+        "hook_text": "",
+        "has_number_in_hook": false,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": false,
+        "hook_word_count": 0,
+        "hook_score": 0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "pacing_analysis": {
+        "video_id": "demo016",
+        "available": false,
+        "overall_wpm": 0.0,
+        "first_minute_wpm": 0.0,
+        "pacing_acceleration": 0.0,
+        "avg_segment_seconds": 0.0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "engagement_proxy": {
+        "video_id": "demo016",
+        "like_ratio": 0.02,
+        "comment_ratio": 0.0008,
+        "views_per_day": 481.7,
+        "views_vs_channel_avg": 0.27,
+        "proxy_retention_score": 56
+      },
+      "performance_score": {
+        "video_id": "demo016",
+        "overall_score": 40,
+        "breakdown": {
+          "engagement": 56,
+          "title": 5,
+          "thumbnail": 42
+        },
+        "weights_used": {
+          "engagement": 0.5,
+          "title": 0.25,
+          "thumbnail": 0.25
+        },
+        "explanation": "'Blackpine Lumber: How A Family Business Became A Monopoly' scored 40/100. Likely drivers: it underperformed the channel average (0.3x), which likely caps how much the title/thumbnail/hook could compensate; a strong like ratio (2.0% of viewers); no caption track was available to verify the opening hook, so this factor was excluded from scoring rather than assumed."
+      }
+    },
+    {
+      "video_id": "demo006",
+      "title": "The INSANE Story of How Astrid Motors Went Bankrupt Twice",
+      "url": "https://www.youtube.com/watch?v=demo006",
+      "view_count": 1100000,
+      "like_count": 22000,
+      "comment_count": 900,
+      "duration_seconds": 990,
+      "published_at": "2019-04-22T15:00:00Z",
+      "category": "Twice / Studios / Sold",
+      "format_tags": [
+        "Origin / Rise & Fall Story"
+      ],
+      "title_analysis": {
+        "video_id": "demo006",
+        "title": "The INSANE Story of How Astrid Motors Went Bankrupt Twice",
+        "char_count": 57,
+        "word_count": 10,
+        "has_number": false,
+        "has_money": false,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 1,
+        "power_words": [
+          "insane",
+          "story"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "The {EMPHASIS} Story of How {SUBJECT} Went Bankrupt Twice",
+        "curiosity_score": 25
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo006",
+        "width": 640,
+        "height": 360,
+        "brightness": 137.3,
+        "contrast": 11.5,
+        "saturation": 140.6,
+        "warm_ratio": 0.0,
+        "dominant_colors": [
+          "#5490c2",
+          "#4a86b8",
+          "#5e9acc",
+          "#65a1d3",
+          "#6aa6d8"
+        ],
+        "face_count": null,
+        "visual_hook_score": 27
+      },
+      "hook_analysis": {
+        "video_id": "demo006",
+        "available": false,
+        "hook_text": "",
+        "has_number_in_hook": false,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": false,
+        "hook_word_count": 0,
+        "hook_score": 0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "pacing_analysis": {
+        "video_id": "demo006",
+        "available": false,
+        "overall_wpm": 0.0,
+        "first_minute_wpm": 0.0,
+        "pacing_acceleration": 0.0,
+        "avg_segment_seconds": 0.0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "engagement_proxy": {
+        "video_id": "demo006",
+        "like_ratio": 0.02,
+        "comment_ratio": 0.00082,
+        "views_per_day": 414.9,
+        "views_vs_channel_avg": 0.24,
+        "proxy_retention_score": 55
+      },
+      "performance_score": {
+        "video_id": "demo006",
+        "overall_score": 40,
+        "breakdown": {
+          "engagement": 55,
+          "title": 25,
+          "thumbnail": 27
+        },
+        "weights_used": {
+          "engagement": 0.5,
+          "title": 0.25,
+          "thumbnail": 0.25
+        },
+        "explanation": "'The INSANE Story of How Astrid Motors Went Bankrupt Twice' scored 40/100. Likely drivers: it underperformed the channel average (0.2x), which likely caps how much the title/thumbnail/hook could compensate; a strong like ratio (2.0% of viewers); no caption track was available to verify the opening hook, so this factor was excluded from scoring rather than assumed; fits the channel's recurring 'Origin / Rise & Fall Story' format."
+      }
+    },
+    {
+      "video_id": "demo010",
+      "title": "How Palletwave Built A Logistics Empire With $0",
+      "url": "https://www.youtube.com/watch?v=demo010",
+      "view_count": 980000,
+      "like_count": 19000,
+      "comment_count": 700,
+      "duration_seconds": 720,
+      "published_at": "2019-10-09T15:00:00Z",
+      "category": "Empire / Bank / Billion",
+      "format_tags": [
+        "Origin / Rise & Fall Story"
+      ],
+      "title_analysis": {
+        "video_id": "demo010",
+        "title": "How Palletwave Built A Logistics Empire With $0",
+        "char_count": 47,
+        "word_count": 8,
+        "has_number": true,
+        "has_money": true,
+        "has_question": false,
+        "has_colon": false,
+        "all_caps_word_count": 0,
+        "power_words": [
+          "empire"
+        ],
+        "superlatives": [],
+        "is_second_person": false,
+        "template": "How {SUBJECT} Built A {SUBJECT} Empire With {NUM}",
+        "curiosity_score": 35
+      },
+      "thumbnail_analysis": {
+        "video_id": "demo010",
+        "width": 640,
+        "height": 360,
+        "brightness": 144.7,
+        "contrast": 11.5,
+        "saturation": 90.2,
+        "warm_ratio": 1.0,
+        "dominant_colors": [
+          "#68a468",
+          "#5e9a5e",
+          "#72ae72",
+          "#79b579",
+          "#7eba7e"
+        ],
+        "face_count": null,
+        "visual_hook_score": 41
+      },
+      "hook_analysis": {
+        "video_id": "demo010",
+        "available": false,
+        "hook_text": "",
+        "has_number_in_hook": false,
+        "has_question_in_hook": false,
+        "has_second_person_in_hook": false,
+        "has_contrast_marker": false,
+        "hook_word_count": 0,
+        "hook_score": 0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "pacing_analysis": {
+        "video_id": "demo010",
+        "available": false,
+        "overall_wpm": 0.0,
+        "first_minute_wpm": 0.0,
+        "pacing_acceleration": 0.0,
+        "avg_segment_seconds": 0.0,
+        "reason_unavailable": "Fixture video has no transcript (simulates captions disabled)"
+      },
+      "engagement_proxy": {
+        "video_id": "demo010",
+        "like_ratio": 0.01939,
+        "comment_ratio": 0.00071,
+        "views_per_day": 395.0,
+        "views_vs_channel_avg": 0.21,
+        "proxy_retention_score": 44
+      },
+      "performance_score": {
+        "video_id": "demo010",
+        "overall_score": 41,
+        "breakdown": {
+          "engagement": 44,
+          "title": 35,
+          "thumbnail": 41
+        },
+        "weights_used": {
+          "engagement": 0.5,
+          "title": 0.25,
+          "thumbnail": 0.25
+        },
+        "explanation": "'How Palletwave Built A Logistics Empire With $0' scored 41/100. Likely drivers: it underperformed the channel average (0.2x), which likely caps how much the title/thumbnail/hook could compensate; no caption track was available to verify the opening hook, so this factor was excluded from scoring rather than assumed; fits the channel's recurring 'Origin / Rise & Fall Story' format."
+      }
+    }
+  ],
+  "ideas": [
+    {
+      "title": "How Solvane Energy Made 10 In A Housing Crash",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "'Solvane Energy' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'How {SUBJECT} Made {NUM} In A Housing Crash' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Ironclad Watches Made 3 In A Housing Crash",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "'Ironclad Watches' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'How {SUBJECT} Made {NUM} In A Housing Crash' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Meridian Toys Made $500,000 In A Housing Crash",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "'Meridian Toys' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'How {SUBJECT} Made {NUM} In A Housing Crash' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Larkspur Airlines Made 10 In A Housing Crash",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "'Larkspur Airlines' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'How {SUBJECT} Made {NUM} In A Housing Crash' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Trellis Media Made 3 In A Housing Crash",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "'Trellis Media' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'How {SUBJECT} Made {NUM} In A Housing Crash' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Rivals Made $500,000 In A Housing Crash",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "'Rivals' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'How {SUBJECT} Made {NUM} In A Housing Crash' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Quillion Games Made 10 In A Housing Crash",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "'Quillion Games' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'How {SUBJECT} Made {NUM} In A Housing Crash' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Glasswick Studios Made 3 In A Housing Crash",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "'Glasswick Studios' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'How {SUBJECT} Made {NUM} In A Housing Crash' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Estuary Films Made $500,000 In A Housing Crash",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "'Estuary Films' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'How {SUBJECT} Made {NUM} In A Housing Crash' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Ravensworth Bank Made 10 In A Housing Crash",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "'Ravensworth Bank' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'How {SUBJECT} Made {NUM} In A Housing Crash' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Blackpine Lumber Made 3 In A Housing Crash",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "'Blackpine Lumber' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'How {SUBJECT} Made {NUM} In A Housing Crash' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The REAL Truth About Northgate Freight Films' Bankruptcy",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy",
+      "rationale": "'Northgate Freight' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The SECRET Truth About Larkspur Airlines Films' Bankruptcy",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy",
+      "rationale": "'Larkspur Airlines' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The REAL Truth About Glasswick Studios Films' Bankruptcy",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy",
+      "rationale": "'Glasswick Studios' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The REAL Truth About Ravensworth Bank Films' Bankruptcy",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy",
+      "rationale": "'Ravensworth Bank' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The TRUE Truth About Blackpine Lumber Films' Bankruptcy",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy",
+      "rationale": "'Blackpine Lumber' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The Rise & Fall Of Pinehollow Studios Bank",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "The Rise & Fall Of {SUBJECT} Bank",
+      "rationale": "'Pinehollow Studios' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The Rise & Fall Of {SUBJECT} Bank' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The Rise & Fall Of Larkspur Airlines Bank",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "The Rise & Fall Of {SUBJECT} Bank",
+      "rationale": "'Larkspur Airlines' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The Rise & Fall Of {SUBJECT} Bank' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The Rise & Fall Of Trellis Media Bank",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "The Rise & Fall Of {SUBJECT} Bank",
+      "rationale": "'Trellis Media' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The Rise & Fall Of {SUBJECT} Bank' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The Rise & Fall Of Kestrel Airlines Bank",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "The Rise & Fall Of {SUBJECT} Bank",
+      "rationale": "'Kestrel Airlines' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The Rise & Fall Of {SUBJECT} Bank' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The Rise & Fall Of Hurricane Boots Bank",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "The Rise & Fall Of {SUBJECT} Bank",
+      "rationale": "'Hurricane Boots' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The Rise & Fall Of {SUBJECT} Bank' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The Rise & Fall Of Quillion Games Bank",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "The Rise & Fall Of {SUBJECT} Bank",
+      "rationale": "'Quillion Games' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The Rise & Fall Of {SUBJECT} Bank' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The Rise & Fall Of Choral Records Bank",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "The Rise & Fall Of {SUBJECT} Bank",
+      "rationale": "'Choral Records' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The Rise & Fall Of {SUBJECT} Bank' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The Rise & Fall Of Blackpine Lumber Bank",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "The Rise & Fall Of {SUBJECT} Bank",
+      "rationale": "'Blackpine Lumber' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The Rise & Fall Of {SUBJECT} Bank' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The REAL Story of How Northgate Freight Went Bankrupt Twice",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "The {EMPHASIS} Story of How {SUBJECT} Went Bankrupt Twice",
+      "rationale": "'Northgate Freight' is mentioned in the channel's own video descriptions but has never been the subject of a dedicated episode; this applies the channel's recurring 'The {EMPHASIS} Story of How {SUBJECT} Went Bankrupt Twice' title pattern to a subject it hasn't covered yet.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Airlines Made 10 In A Housing Crash",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "The channel already covered 'Airlines', but never through the 'How {SUBJECT} Made {NUM} In A Housing Crash' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The Rise & Fall Of Copperhall Realty Bank",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "The Rise & Fall Of {SUBJECT} Bank",
+      "rationale": "The channel already covered 'Copperhall Realty', but never through the 'The Rise & Fall Of {SUBJECT} Bank' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The SHOCKING Story of How Copperhall Realty Went Bankrupt Twice",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "The {EMPHASIS} Story of How {SUBJECT} Went Bankrupt Twice",
+      "rationale": "The channel already covered 'Copperhall Realty', but never through the 'The {EMPHASIS} Story of How {SUBJECT} Went Bankrupt Twice' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Boots Made 3 In A Housing Crash",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "The channel already covered 'Boots', but never through the 'How {SUBJECT} Made {NUM} In A Housing Crash' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The SHOCKING Story of How College Dropout Went Bankrupt Twice",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "The {EMPHASIS} Story of How {SUBJECT} Went Bankrupt Twice",
+      "rationale": "The channel already covered 'College Dropout', but never through the 'The {EMPHASIS} Story of How {SUBJECT} Went Bankrupt Twice' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Bramble Coffee Made 3 In A Housing Crash",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "The channel already covered 'Bramble Coffee', but never through the 'How {SUBJECT} Made {NUM} In A Housing Crash' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "The REAL Truth About Bramble Coffee Films' Bankruptcy",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy",
+      "rationale": "The channel already covered 'Bramble Coffee', but never through the 'The {EMPHASIS} Truth About {SUBJECT} Films' Bankruptcy' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Betting Made 3 In A Housing Crash",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "The channel already covered 'Betting', but never through the 'How {SUBJECT} Made {NUM} In A Housing Crash' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Glasswick Made 3 In A Housing Crash",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "The channel already covered 'Glasswick', but never through the 'How {SUBJECT} Made {NUM} In A Housing Crash' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Marrow Made 3 In A Housing Crash",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "The channel already covered 'Marrow', but never through the 'How {SUBJECT} Made {NUM} In A Housing Crash' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Fooled Made 3 In A Housing Crash",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "The channel already covered 'Fooled', but never through the 'How {SUBJECT} Made {NUM} In A Housing Crash' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Ravensworth Made 3 In A Housing Crash",
+      "category_label": "Empire / Bank / Billion",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "The channel already covered 'Ravensworth', but never through the 'How {SUBJECT} Made {NUM} In A Housing Crash' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    },
+    {
+      "title": "How Astrid Motors Made 3 In A Housing Crash",
+      "category_label": "Twice / Studios / Sold",
+      "template_used": "How {SUBJECT} Made {NUM} In A Housing Crash",
+      "rationale": "The channel already covered 'Astrid Motors', but never through the 'How {SUBJECT} Made {NUM} In A Housing Crash' angle -- a genuinely new story (e.g. a rivalry, downfall, or insider angle) rather than a re-upload of the existing video.",
+      "is_llm_generated": false
+    }
+  ]
+}

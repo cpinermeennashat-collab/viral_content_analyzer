@@ -1,0 +1,20 @@
+# Core -- required for the pipeline to run at all.
+requests>=2.31
+Pillow>=10.0
+numpy>=1.24
+youtube-transcript-api>=1.0
+
+# Topic clustering (categorize.py). Without it, categorization falls back to
+# rule-based format tags only -- the pipeline still runs.
+scikit-learn>=1.3
+
+# Optional: thumbnail face detection (thumbnails.py). Without it, face_count
+# is left as None and simply excluded from the visual-hook score.
+opencv-python-headless>=4.8
+
+# Optional: --use-llm ideation via Claude. Without it, ideation falls back to
+# the rule-based template-mining generator.
+anthropic>=0.40
+
+# Test suite
+pytest>=8.0

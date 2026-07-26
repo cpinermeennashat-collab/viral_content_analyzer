@@ -1,0 +1,277 @@
+{
+  "channel": {
+    "title": "Ledger & Legacy (SYNTHETIC DEMO CHANNEL)",
+    "subscribers": 1850000,
+    "total_views": 192000000
+  },
+  "videos": [
+    {
+      "video_id": "demo001",
+      "title": "How Voltrex Makes $4 Billion Selling Batteries Nobody Wanted",
+      "description": "The story of Voltrex. Rivals like Solvane Energy and Ironclad Watches never saw it coming.",
+      "published_at": "2023-01-10T15:00:00Z",
+      "view_count": 9800000,
+      "like_count": 410000,
+      "comment_count": 18500,
+      "duration_seconds": 920,
+      "thumbnail_seed": {"base_color": [214, 64, 40], "face": true},
+      "transcript": [
+        {"text": "In 2016 this company had $12 in the bank.", "start": 0.0, "duration": 3.0},
+        {"text": "Three years later it was worth $4 billion.", "start": 3.0, "duration": 3.0},
+        {"text": "But nobody expected what happened next.", "start": 6.0, "duration": 3.0},
+        {"text": "This is the story of Voltrex.", "start": 9.0, "duration": 2.5},
+        {"text": "It starts with a failed battery factory.", "start": 11.5, "duration": 3.0},
+        {"text": "And a founder nobody believed in.", "start": 14.5, "duration": 3.0}
+      ]
+    },
+    {
+      "video_id": "demo002",
+      "title": "The Rise & Fall Of Ferrocan: A $6 Billion Steel Empire",
+      "description": "Ferrocan once supplied half the world's steel. Northgate Freight depended on it entirely.",
+      "published_at": "2022-06-02T15:00:00Z",
+      "view_count": 7200000,
+      "like_count": 265000,
+      "comment_count": 12100,
+      "duration_seconds": 1040,
+      "thumbnail_seed": {"base_color": [90, 90, 100], "face": false},
+      "transcript": [
+        {"text": "Ferrocan built half the bridges in Europe.", "start": 0.0, "duration": 3.0},
+        {"text": "Then it lost everything in eighteen months.", "start": 3.0, "duration": 3.0},
+        {"text": "Why did nobody stop it?", "start": 6.0, "duration": 2.0},
+        {"text": "This is the rise and fall of a steel empire.", "start": 8.0, "duration": 3.5}
+      ]
+    },
+    {
+      "video_id": "demo003",
+      "title": "How A College Dropout Built Bramble Coffee From A Garage",
+      "description": "Bramble Coffee started with $40. Ashgrove Dairy was its first supplier.",
+      "published_at": "2021-11-20T15:00:00Z",
+      "view_count": 6100000,
+      "like_count": 240000,
+      "comment_count": 9000,
+      "duration_seconds": 780,
+      "thumbnail_seed": {"base_color": [150, 100, 50], "face": true},
+      "transcript": [
+        {"text": "You've probably had Bramble Coffee.", "start": 0.0, "duration": 2.5},
+        {"text": "But you have no idea how it started.", "start": 2.5, "duration": 2.5},
+        {"text": "$40. A garage. One bad idea.", "start": 5.0, "duration": 2.5}
+      ]
+    },
+    {
+      "video_id": "demo004",
+      "title": "Nordholm: The Secret Watch Company That Fooled The Rich",
+      "description": "Nordholm sold watches to millionaires for decades. Trellis Media exposed the truth in 2019.",
+      "published_at": "2020-09-14T15:00:00Z",
+      "view_count": 2400000,
+      "like_count": 61000,
+      "comment_count": 2200,
+      "duration_seconds": 860,
+      "thumbnail_seed": {"base_color": [40, 40, 50], "face": false},
+      "transcript": []
+    },
+    {
+      "video_id": "demo005",
+      "title": "How Quillion Games Accidentally Created The Biggest Flop In History",
+      "description": "Quillion Games spent $200 million on a single title. Pinehollow Studios warned them not to.",
+      "published_at": "2023-08-05T15:00:00Z",
+      "view_count": 5300000,
+      "like_count": 190000,
+      "comment_count": 15200,
+      "duration_seconds": 700,
+      "thumbnail_seed": {"base_color": [200, 30, 30], "face": true},
+      "transcript": [
+        {"text": "$200 million. Gone in six weeks.", "start": 0.0, "duration": 2.5},
+        {"text": "Turns out nobody wanted to play it.", "start": 2.5, "duration": 3.0},
+        {"text": "But the real story is worse than you think.", "start": 5.5, "duration": 3.0}
+      ]
+    },
+    {
+      "video_id": "demo006",
+      "title": "The INSANE Story of How Astrid Motors Went Bankrupt Twice",
+      "description": "Astrid Motors is the only car company to fail twice and come back. Larkspur Airlines invested both times.",
+      "published_at": "2019-04-22T15:00:00Z",
+      "view_count": 1100000,
+      "like_count": 22000,
+      "comment_count": 900,
+      "duration_seconds": 990,
+      "thumbnail_seed": {"base_color": [70, 130, 180], "face": false},
+      "transcript": []
+    },
+    {
+      "video_id": "demo007",
+      "title": "Kestrel Airlines: How One Bad Decision Destroyed A $9 Billion Company",
+      "description": "Kestrel Airlines was untouchable for 40 years. Meridian Toys shared office space with them in the early days.",
+      "published_at": "2022-02-11T15:00:00Z",
+      "view_count": 8900000,
+      "like_count": 380000,
+      "comment_count": 21000,
+      "duration_seconds": 1100,
+      "thumbnail_seed": {"base_color": [30, 60, 120], "face": true},
+      "transcript": [
+        {"text": "One email. That's all it took.", "start": 0.0, "duration": 2.0},
+        {"text": "$9 billion dollars, gone.", "start": 2.0, "duration": 2.5},
+        {"text": "Why did the board approve it anyway?", "start": 4.5, "duration": 3.0},
+        {"text": "You won't believe who signed off on it.", "start": 7.5, "duration": 3.0}
+      ]
+    },
+    {
+      "video_id": "demo008",
+      "title": "How Marrow Foods Turned Expired Milk Into A $500 Million Business",
+      "description": "Marrow Foods pivoted overnight. Solvane Energy tried the same trick and failed.",
+      "published_at": "2021-03-18T15:00:00Z",
+      "view_count": 3200000,
+      "like_count": 88000,
+      "comment_count": 4100,
+      "duration_seconds": 640,
+      "thumbnail_seed": {"base_color": [230, 210, 120], "face": true},
+      "transcript": [
+        {"text": "This company sold spoiled milk on purpose.", "start": 0.0, "duration": 3.0},
+        {"text": "Then made half a billion dollars.", "start": 3.0, "duration": 2.5}
+      ]
+    },
+    {
+      "video_id": "demo009",
+      "title": "The Scammer Who Sold Glasswick Studios Twice",
+      "description": "Glasswick Studios was sold to two different buyers in the same week. Ironclad Watches financed one of them.",
+      "published_at": "2020-12-01T15:00:00Z",
+      "view_count": 4700000,
+      "like_count": 150000,
+      "comment_count": 8300,
+      "duration_seconds": 610,
+      "thumbnail_seed": {"base_color": [180, 40, 100], "face": true},
+      "transcript": [
+        {"text": "He sold the same studio to two buyers.", "start": 0.0, "duration": 2.5},
+        {"text": "In the same week.", "start": 2.5, "duration": 1.5},
+        {"text": "How did nobody notice?", "start": 4.0, "duration": 2.5}
+      ]
+    },
+    {
+      "video_id": "demo010",
+      "title": "How Palletwave Built A Logistics Empire With $0",
+      "description": "Palletwave started with a single borrowed truck. Northgate Freight refused to compete directly.",
+      "published_at": "2019-10-09T15:00:00Z",
+      "view_count": 980000,
+      "like_count": 19000,
+      "comment_count": 700,
+      "duration_seconds": 720,
+      "thumbnail_seed": {"base_color": [90, 150, 90], "face": false},
+      "transcript": []
+    },
+    {
+      "video_id": "demo011",
+      "title": "Hurricane Boots: How An Ugly Shoe Made $3 Billion",
+      "description": "Hurricane Boots was mocked for years. Meridian Toys almost bought the company for scrap value.",
+      "published_at": "2022-09-25T15:00:00Z",
+      "view_count": 6800000,
+      "like_count": 300000,
+      "comment_count": 14000,
+      "duration_seconds": 700,
+      "thumbnail_seed": {"base_color": [230, 140, 30], "face": true},
+      "transcript": [
+        {"text": "Everyone hated the way it looked.", "start": 0.0, "duration": 2.5},
+        {"text": "Then it made $3 billion dollars.", "start": 2.5, "duration": 2.5},
+        {"text": "Here's the part nobody talks about.", "start": 5.0, "duration": 2.5}
+      ]
+    },
+    {
+      "video_id": "demo012",
+      "title": "The Rise & Fall Of Ravensworth Bank",
+      "description": "Ravensworth Bank was the oldest bank in the region. Trellis Media broke the story that ended it.",
+      "published_at": "2018-07-30T15:00:00Z",
+      "view_count": 1500000,
+      "like_count": 33000,
+      "comment_count": 1400,
+      "duration_seconds": 1200,
+      "thumbnail_seed": {"base_color": [60, 60, 60], "face": false},
+      "transcript": []
+    },
+    {
+      "video_id": "demo013",
+      "title": "How Tidewell Insurance Made Billions Betting Against You",
+      "description": "Tidewell Insurance built its fortune on a formula nobody questioned. Ashgrove Dairy was one of its earliest clients.",
+      "published_at": "2023-05-19T15:00:00Z",
+      "view_count": 5900000,
+      "like_count": 210000,
+      "comment_count": 9700,
+      "duration_seconds": 880,
+      "thumbnail_seed": {"base_color": [40, 90, 70], "face": true},
+      "transcript": [
+        {"text": "You've paid this company your whole life.", "start": 0.0, "duration": 2.5},
+        {"text": "And you didn't know the formula was rigged.", "start": 2.5, "duration": 3.0},
+        {"text": "Until now.", "start": 5.5, "duration": 1.5}
+      ]
+    },
+    {
+      "video_id": "demo014",
+      "title": "Choral Records: The Real Story Behind Music's Biggest Scam",
+      "description": "Choral Records signed hundreds of artists it never paid. Pinehollow Studios exposed the contracts.",
+      "published_at": "2021-01-22T15:00:00Z",
+      "view_count": 2100000,
+      "like_count": 54000,
+      "comment_count": 3100,
+      "duration_seconds": 760,
+      "thumbnail_seed": {"base_color": [120, 40, 140], "face": false},
+      "transcript": []
+    },
+    {
+      "video_id": "demo015",
+      "title": "How Fennimore Toys Built An Empire From A Single Idea",
+      "description": "Fennimore Toys rejected every investor for years. Larkspur Airlines was the only company that believed in them.",
+      "published_at": "2020-03-08T15:00:00Z",
+      "view_count": 3600000,
+      "like_count": 95000,
+      "comment_count": 4600,
+      "duration_seconds": 690,
+      "thumbnail_seed": {"base_color": [230, 60, 90], "face": true},
+      "transcript": [
+        {"text": "Every investor said no.", "start": 0.0, "duration": 2.0},
+        {"text": "37 times.", "start": 2.0, "duration": 1.5},
+        {"text": "Then one idea changed everything.", "start": 3.5, "duration": 2.5}
+      ]
+    },
+    {
+      "video_id": "demo016",
+      "title": "Blackpine Lumber: How A Family Business Became A Monopoly",
+      "description": "Blackpine Lumber quietly bought out every competitor. Meridian Toys sourced all its wood from them.",
+      "published_at": "2019-06-17T15:00:00Z",
+      "view_count": 1250000,
+      "like_count": 25000,
+      "comment_count": 1000,
+      "duration_seconds": 900,
+      "thumbnail_seed": {"base_color": [80, 60, 40], "face": false},
+      "transcript": []
+    },
+    {
+      "video_id": "demo017",
+      "title": "The SHOCKING Truth About Estuary Films' Bankruptcy",
+      "description": "Estuary Films collapsed overnight. Solvane Energy was quietly funding half its productions.",
+      "published_at": "2022-12-14T15:00:00Z",
+      "view_count": 4300000,
+      "like_count": 140000,
+      "comment_count": 7200,
+      "duration_seconds": 730,
+      "thumbnail_seed": {"base_color": [200, 180, 40], "face": true},
+      "transcript": [
+        {"text": "This studio made your favorite movies.", "start": 0.0, "duration": 2.5},
+        {"text": "Then it disappeared overnight.", "start": 2.5, "duration": 2.5},
+        {"text": "Why did nobody warn the actors?", "start": 5.0, "duration": 2.5}
+      ]
+    },
+    {
+      "video_id": "demo018",
+      "title": "How Copperhall Realty Made $1 Billion In A Housing Crash",
+      "description": "Copperhall Realty bet against the market and won. Ironclad Watches lost everything doing the opposite.",
+      "published_at": "2023-11-02T15:00:00Z",
+      "view_count": 7600000,
+      "like_count": 320000,
+      "comment_count": 16800,
+      "duration_seconds": 810,
+      "thumbnail_seed": {"base_color": [180, 90, 30], "face": true},
+      "transcript": [
+        {"text": "Everyone else was losing their homes.", "start": 0.0, "duration": 2.5},
+        {"text": "This company made $1 billion dollars.", "start": 2.5, "duration": 2.5},
+        {"text": "Here's how they saw it coming.", "start": 5.0, "duration": 2.5}
+      ]
+    }
+  ]
+}

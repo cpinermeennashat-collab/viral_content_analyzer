@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.env
+
+# Generated reports from live runs -- keep the directory and the committed
+# offline-demo example, ignore everything else (user-specific channel output).
+reports/*
+!reports/.gitkeep
+!reports/offline_demo/
+!reports/offline_demo/**
